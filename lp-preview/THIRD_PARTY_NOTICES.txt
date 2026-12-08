@@ -1,0 +1,17 @@
+PANEL Q landing page assets
+
+Lucide icons: https://github.com/lucide-icons/lucide
+ISC License. Copyright (c) Lucide Contributors.
+Exported from the project's installed lucide-react package; see its LICENSE.
+
+canvas-confetti: https://github.com/catdad/canvas-confetti
+ISC License. Copyright (c) 2020 Kiril Vatev.
+Reused from the project's installed canvas-confetti package.
+
+qrcode.react: https://github.com/zpao/qrcode.react
+ISC License. Copyright (c) 2015, Paul O’Shannessy.
+Generates only the QR pointing to this page's local sample demo.
+
+Generated hero and event photographs: created with the built-in ImageGen tool for this PANEL Q project on 2026-10-23. They are illustrative assets, not actual customer events.
+
+Handwritten answer samples: twelve transparent raster assets generated for PANEL Q on 2026-10-24. Not a typeface or copied customer submission.
